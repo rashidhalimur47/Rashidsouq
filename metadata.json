@@ -1,0 +1,6 @@
+{
+  "name": "Zafrox",
+  "description": "Premium Islamic e-commerce app selling physical Islamic products like Jaiynamaj, Tasbih, Atar, and clothing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

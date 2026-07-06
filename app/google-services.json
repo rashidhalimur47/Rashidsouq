@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "105911228063",
+    "project_id": "rashid-souq-aistudio",
+    "storage_bucket": "rashid-souq-aistudio.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:105911228063:android:9d45e523f95e8bc4",
+        "android_client_info": {
+          "package_name": "com.zafrox.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "dummy_api_key_for_firebase_analytics_only"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "3"
+}

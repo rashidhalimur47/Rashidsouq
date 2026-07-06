@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zafrox - Premium Shopping Experience</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#f4fbf7',
+                            100: '#e6f7ed',
+                            500: '#2e7d32',
+                            600: '#1b5e20',
+                            700: '#114214',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 flex flex-col min-h-screen">
+
+    <!-- Header Navigation -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-primary-500 rounded-xl flex items-center justify-center shadow-lg shadow-primary-500/20">
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                    </svg>
+                </div>
+                <span class="text-2xl font-black tracking-tight text-slate-950">Zafrox</span>
+            </div>
+            
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+                <a href="index.html" class="text-primary-500 hover:text-primary-600 transition">Home</a>
+                <a href="privacy.html" class="hover:text-primary-500 transition">Privacy Policy</a>
+                <a href="terms.html" class="hover:text-primary-500 transition">Terms & Conditions</a>
+            </nav>
+
+            <div class="flex items-center space-x-4">
+                <a href="privacy.html" class="hidden sm:inline-flex text-sm font-semibold text-slate-600 hover:text-primary-500 transition px-4 py-2">Privacy</a>
+                <a href="terms.html" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-primary-500 hover:bg-primary-600 text-white font-semibold text-sm shadow-lg shadow-primary-500/10 transition">
+                    Terms & Conditions
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="flex-grow">
+        <div class="relative overflow-hidden py-24 lg:py-32 bg-gradient-to-b from-white to-slate-50">
+            <!-- Decorative blur background -->
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary-100/40 rounded-full blur-3xl -z-10"></div>
+            
+            <div class="max-w-7xl mx-auto px-6 text-center">
+                <div class="inline-flex items-center space-x-2 bg-primary-50 text-primary-600 px-4 py-1.5 rounded-full text-xs font-semibold mb-8">
+                    <span class="w-2 h-2 rounded-full bg-primary-500 animate-pulse"></span>
+                    <span>Official Companion Website</span>
+                </div>
+                
+                <h1 class="text-5xl lg:text-7xl font-black tracking-tight text-slate-950 max-w-4xl mx-auto leading-[1.15]">
+                    Your Premium Marketplace for <span class="text-primary-500 bg-gradient-to-r from-primary-500 to-emerald-600 bg-clip-text text-transparent">Every Need</span>
+                </h1>
+                
+                <p class="mt-8 text-lg lg:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed">
+                    Explore high-quality products, dynamic localization in Bengali and English, verified user reviews, real-time secure ordering, and immersive dark mode.
+                </p>
+
+                <div class="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="privacy.html" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 bg-primary-500 hover:bg-primary-600 text-white font-bold rounded-2xl shadow-xl shadow-primary-500/20 transition-all transform hover:-translate-y-0.5">
+                        Read Privacy Policy
+                    </a>
+                    <a href="terms.html" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 bg-white hover:bg-slate-50 text-slate-800 font-bold rounded-2xl border border-slate-200 shadow-sm transition-all transform hover:-translate-y-0.5">
+                        Terms of Service
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- App Features -->
+        <div class="py-24 bg-white border-t border-b border-slate-100">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <h2 class="text-3xl font-extrabold text-slate-950 tracking-tight">Our Platform Principles</h2>
+                    <p class="mt-4 text-slate-600">Built with privacy, transparency, and a delightful user interface at the center.</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Feature 1 -->
+                    <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:border-primary-100 transition-all group">
+                        <div class="w-12 h-12 bg-primary-50 rounded-2xl flex items-center justify-center text-primary-500 mb-6 group-hover:scale-110 transition">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-950 mb-3">Strong Data Protection</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm">
+                            Your personal data is protected with end-to-end industry security protocols. We do not sell or share your personal information.
+                        </p>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:border-primary-100 transition-all group">
+                        <div class="w-12 h-12 bg-primary-50 rounded-2xl flex items-center justify-center text-primary-500 mb-6 group-hover:scale-110 transition">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-950 mb-3">Transparent Terms</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm">
+                            Fair use terms, clear transaction pathways, and authentic product return/delivery status management.
+                        </p>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:border-primary-100 transition-all group">
+                        <div class="w-12 h-12 bg-primary-50 rounded-2xl flex items-center justify-center text-primary-500 mb-6 group-hover:scale-110 transition">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-950 mb-3">Authentic Reviews</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm">
+                            To ensure authenticity and trust, we only allow users who have successfully received a product to submit reviews and ratings.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-16 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12">
+            <div class="md:col-span-2">
+                <div class="flex items-center space-x-3 text-white mb-6">
+                    <div class="w-8 h-8 bg-primary-500 rounded-lg flex items-center justify-center">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                        </svg>
+                    </div>
+                    <span class="text-xl font-black tracking-tight">Zafrox</span>
+                </div>
+                <p class="text-sm max-w-sm leading-relaxed">
+                    Zafrox offers an amazing collection of authentic products with seamless local delivery and payment options. 
+                </p>
+            </div>
+            
+            <div>
+                <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-6">Legal</h4>
+                <ul class="space-y-4 text-sm">
+                    <li><a href="privacy.html" class="hover:text-white transition">Privacy Policy</a></li>
+                    <li><a href="terms.html" class="hover:text-white transition">Terms & Conditions</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-6">Support</h4>
+                <ul class="space-y-4 text-sm">
+                    <li><span class="text-slate-300">Email:</span> support@zafrox-app.com</li>
+                    <li><span class="text-slate-300">Live:</span> App Support Center</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-slate-800/60 text-xs text-center flex flex-col sm:flex-row items-center justify-between gap-4">
+            <span>&copy; 2026 Zafrox. All rights reserved.</span>
+            <div class="flex space-x-6">
+                <a href="privacy.html" class="hover:text-white transition">Privacy</a>
+                <a href="terms.html" class="hover:text-white transition">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
